@@ -1,0 +1,31 @@
+span {
+  display: inline-block;
+}
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.head-left-title {
+  font-size: 36px;
+  font-weight: 700;
+}
+.head-left-nav {
+  font-size: 18px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.head-right-inp {
+  border: none;
+  outline: none;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 400;
+  border-radius: 37px;
+  background-color: #374151;
+  color: #ffffff;
+}

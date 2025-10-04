@@ -1,0 +1,114 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.content-title {
+  font-size: 32px;
+  font-weight: 600;
+}
+.content-text {
+  font-size: 22px;
+  font-weight: 400;
+  color: #868686;
+}
+.content-explore {
+  position: relative;
+  width: 100%;
+  /* height: 100%;  */
+  overflow: hidden;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.content-explore img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3/1;
+  object-fit: fill;
+}
+.content-explore::after {
+  content: "";
+  position: absolute;
+  inset: 0; /* top, right, bottom, left = 0 */
+  /* background: linear-gradient(to right, #1d1d1d 0%, #1d1d1d 80%); */
+  background: linear-gradient(to right, #1d1d1d 0%, transparent 80%);
+  opacity: 0.6; /* tuỳ chỉnh độ tối */
+}
+.content-explore-box {
+  position: absolute;
+  left: 45px;
+  bottom: 40px;
+  max-width: 585px;
+  color: #ffffff;
+  z-index: 2;
+}
+.content-explore-box h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.content-explore-box p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+}
+.content-release {
+  font-size: 36px;
+  font-weight: 600;
+}
+.content-list {
+  display: flex;
+  /* justify-content: flex-start;
+  align-items: center; */
+  gap: 30px;
+}
+.list-item {
+  width: calc(16.67% - 30px);
+  flex: 1;
+  cursor: pointer;
+  width: 100%;
+  overflow: hidden;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.box-name {
+  display: flex;
+  justify-content: center;
+}
+.list-item-name {
+  text-align: center;
+  max-width: 80%;
+  font-size: 16px;
+  font-weight: 600;
+}
+.list-item-box {
+  position: relative;
+}
+.list-item-box::after {
+  content: "";
+  position: absolute;
+  inset: 0; /* top, right, bottom, left = 0 */
+  /* background: linear-gradient(to right, #1d1d1d 0%, #1d1d1d 80%); */
+  background: linear-gradient(to top, #192026 0%, transparent 80%);
+  opacity: 1; /* tuỳ chỉnh độ tối */
+}
+.list-item img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+}
+.list-item-text {
+  position: absolute;
+  z-index: 2;
+  color: #ffffff;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 16px;
+  font-weight: 400;
+}
